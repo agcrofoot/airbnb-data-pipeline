@@ -1,0 +1,16 @@
+# Ignore Excel temp files
+*.tmp
+~$*
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+
+# Ignore Power BI autosave files
+*.pbix-autosave
+
+# Optional: ignore Excel if it's huge
+# /data/Airbnb_data.xlsx
